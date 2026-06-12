@@ -1,0 +1,20 @@
+.DS_Store
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+
+# Python/editor/runtime noise
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sensitive or large local data should not be committed by default
+data/raw/
+data/private/
+*.key
+*.pem
+*.p12
+
